@@ -37,7 +37,7 @@ public class Solution
 </tbody>
 </table>
 
-<h4>CLI Commands</h4>
+<h4>Console Commands</h4>
 <table>
 <tbody>
 <tr><td><b>Function</b></td><td><b>Constraint</b></td></tr>
