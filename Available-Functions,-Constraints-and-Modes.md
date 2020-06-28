@@ -9,7 +9,7 @@
  <tr><td>UNPAIRED</td><td>Returns the element that has no matching pair</td><td>int[]</td><td>int</td><td>Positive, Negative</td><td>There must be exactly one unpaired element in the array</td></tr>
  <tr><td>COMPLEMENT</td><td>Returns an array with the values not present in the input</td><td>int[]</td><td>int[]</td><td>Positive</td><td>Elements are in the range of -1,000,000 to 1,000,000</td></tr>
 <tr><td>CHECK</td><td>Returns 1 if the nested function body was executed, otherwise returns 0</td><td>function(int[])</td><td>int</td><td>-</td><td>Must have a child function</td></tr>
-<tr><td>COUNT</td><td>Returns the count of the specified int within the array</td><td>int[], int</td><td>int</td><td>-</td><td>-</td></tr>
+<tr><td>COUNT</td><td>Returns the count of the specified int within the array</td><td>int[], int</td><td>int</td><td>-</td><td>Elements are in the range of -1,000,000 to 1,000,000</td></tr>
  </tbody>
  </table>
 
